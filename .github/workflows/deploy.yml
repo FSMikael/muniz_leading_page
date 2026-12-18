@@ -29,10 +29,13 @@ jobs:
       - name: Build Angular (browser only)
         run: npx ng build --configuration production
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/browser
+          path: docs
 
   deploy:
     needs: build

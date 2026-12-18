@@ -8,7 +8,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:muniz_leading_page": "node dist/muniz_leading_page/server/server.mjs",
-    "deploy": "ng build --configuration production && gh-pages -d docs/browser"
+    "deploy": "ng build --configuration production && gh-pages -d docs"
   },
   "prettier": {
     "printWidth": 100,
